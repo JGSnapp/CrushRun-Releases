@@ -1,38 +1,53 @@
 # Crush Run
 
-**[Скачать лаунчер 1.1 в ZIP](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRunLauncher.zip)** · [Скачать EXE](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRunLauncher.exe) · [Игра с лаунчером 0.8.4](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRun-0.8.4-portable.zip) · [Все выпуски](https://github.com/JGSnapp/CrushRun-Releases/releases)
+**[Скачать лаунчер 1.1.1 в ZIP](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRunLauncher.zip)** · [Скачать EXE](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRunLauncher.exe) · [Игра с лаунчером 0.8.5](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRun-0.8.5-portable.zip) · [Все выпуски](https://github.com/JGSnapp/CrushRun-Releases/releases)
 
 Автомобильный экшен для Windows 10/11 x64. Зачищай города, выбирай выезд и прорывайся через патрули к следующей арене. На общей карте 26 городов и 64 дороги. В кампанию можно играть одному или с друзьями.
 
 ## Первый запуск
 
-1. Скачай [лаунчер в ZIP](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRunLauncher.zip) и распакуй в отдельную папку, например `D:\Games\CrushRun`.
-2. Открой **CrushRunLauncher.exe**, выбери **0.8.4** и нажми **Установить**. Дождись проверки файлов, затем нажми **Играть**.
+1. Скачай [лаунчер в ZIP](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRunLauncher.zip) и распакуй в отдельную папку, например `D:\Games\CrushRun`.
+2. Открой **CrushRunLauncher.exe**, выбери **0.8.5** и нажми **Установить**. Дождись проверки файлов, затем нажми **Играть**.
 3. В меню нажми **J**, выбери город и нажми **Enter**. Для старта нажми **W**. Клавиша **N** открывает карту, **B** прокладывает путь до магазина, **C** в меню продолжает кампанию.
 
 Лаунчер требует .NET Framework 4.8 или новее. Для скачивания не нужны аккаунт GitHub и GitHub CLI. Обновления проверяются при открытии и каждые 15 минут. Нажми **F5**, чтобы проверить вручную. Установленная игра работает без сети в одиночном режиме.
 
-![Выбор версии в лаунчере Crush Run 1.1](Launcher.png)
+![Выбор версии в лаунчере Crush Run 1.1.1](Launcher.png)
+
+Если у тебя уже установлен лаунчер 1.1, нажми **F5**, выбери **0.8.5** и нажми **Установить**. Удалять предыдущую версию не нужно.
+
+## Управление
+
+**WASD** или стрелки задают направление на экране. Удерживай две кнопки для диагонали. Если едешь вверх, **S** развернёт машину вниз. Для заднего хода удерживай **Ctrl**. **Shift** включает ручник, **Q** даёт рывок в прохождении, **Пробел** использует оружие.
+
+В заезде нажми **Esc → Управление**, в главном меню открой **Настройки → Кнопки и схема езды**. В лобби кнопка **Управление** находится вверху справа. Щёлкни по ячейке, нажми новую кнопку и выбери **Сохранить**. ПКМ очищает ячейку. Если кнопка занята, игра предложит обменять назначения.
+
+![Назначение клавиш и выбор способа езды в Crush Run](Controls.png)
 
 ## Другие способы запуска
 
 | Что нужно | Что скачать и открыть |
 |---|---|
-| Передать игру целиком или запустить офлайн | [Готовый комплект, 123 МБ](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRun-0.8.4-portable.zip). Распакуй папку `CrushRun` целиком и запусти `CrushRunLauncher.exe`. Игра уже установлена. |
-| Запустить игру напрямую | [Игра 0.8.4 для Windows, 123 МБ](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRun-0.8.4-win-x64.zip). Распакуй целиком и открой `CrashRun/CrashRun.exe`. |
+| Передать игру целиком или запустить офлайн | [Готовый комплект, 123 МБ](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRun-0.8.5-portable.zip). Распакуй папку `CrushRun` целиком и запусти `CrushRunLauncher.exe`. Игра уже установлена. |
+| Запустить игру напрямую | [Игра 0.8.5 для Windows, 123 МБ](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRun-0.8.5-win-x64.zip). Распакуй целиком и открой `CrashRun/CrashRun.exe`. |
 | Установить архив в лаунчер | Перетащи игровой ZIP с окончанием `-win-x64.zip` на окно или выбери **Установить из ZIP**. |
-| Обновить старый лаунчер 1.0 | Закрой его и замени [CrushRunLauncher.exe](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.4/CrushRunLauncher.exe) в той же папке. Оставь папку `Versions` на месте. |
+| Обновить старый лаунчер 1.0 | Закрой его и замени [CrushRunLauncher.exe](https://github.com/JGSnapp/CrushRun-Releases/releases/download/v0.8.5/CrushRunLauncher.exe) в той же папке. Оставь папку `Versions` на месте. |
 
 В разделе **Assets** выбирай файлы с именем **CrushRun**. Архивы **Source code** содержат материалы страницы загрузки. Для каждого файла игры и лаунчера опубликована контрольная сумма SHA-256.
 
 ## Игра по сети
 
-Запустите Steam под разными аккаунтами и откройте одну и ту же версию игры. В главном меню нажмите **L**. Ведущий создаёт лобби и приглашает друзей через Steam или передаёт код. Остальные подключаются до старта и нажимают **Я готов**. В лобби помещается до четырёх игроков. Используется тестовый Steam AppID 480.
+Для игры по сети всем нужна **0.8.5**. Запустите Steam под разными аккаунтами. В главном меню нажмите **L**. Ведущий создаёт лобби и приглашает друзей через Steam или передаёт код. Остальные подключаются до старта и нажимают **Я готов**. В лобби помещается до четырёх игроков. Используется тестовый Steam AppID 480.
+
+Ведущий может выбрать **Короны**, **Прохождение** или **Схватку** в верхней части лобби. Для прохождения можно сменить стартовый город и сложность. Код комнаты и машины сохраняются. После изменений гости снова подтверждают готовность.
+
+![Окно ведущего с выбором режима в лобби Steam](Lobby.png)
 
 ## Версии для Windows
 
 | Выпуск | Изменения |
 |---|---|
+| [0.8.5](https://github.com/JGSnapp/CrushRun-Releases/releases/tag/v0.8.5) | Переназначение 37 действий, поворот по направлению WASD и смена режима в лобби Steam |
 | [0.8.4](https://github.com/JGSnapp/CrushRun-Releases/releases/tag/v0.8.4) | Новое меню и лаунчер с загрузкой без авторизации |
 | [0.8.3](https://github.com/JGSnapp/CrushRun-Releases/releases/tag/v0.8.3) | Вывески магазинов, витрина с управлением мышью и камера на стоянках |
 | [0.8.2](https://github.com/JGSnapp/CrushRun-Releases/releases/tag/v0.8.2) | Навигация к магазинам и исправления на склонах |
